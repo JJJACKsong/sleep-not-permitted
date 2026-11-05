@@ -147,28 +147,33 @@ Chinese-only prompt section (roughly half the prompt cost); `both` emits both la
 
 ## Install / uninstall
 
+From npm (recommended):
 
-The package is a standard DSH bundle (`dsh.bundle.patch` → `cordis.patch.yml`).
+```bash
+dsh plugin --profile <profile> add dsh-plugin-sleep-not-permitted
+```
+
+Desktop profile (managed by the Electron app): install by npm package name
+`dsh-plugin-sleep-not-permitted` in the plugin manager, or from the Discover / market panel.
+
+Prebuilt tarball (no npm, no clone):
+
+```bash
+dsh plugin --profile <profile> add https://github.com/JJJACKsong/sleep-not-permitted/releases/download/v0.4.1/dsh-plugin-sleep-not-permitted-0.4.1.tgz
+```
+
+From a local directory (offline or while editing):
 
 ```bash
 git clone https://github.com/JJJACKsong/sleep-not-permitted.git
-
-# desktop profile (managed by the Electron app): use plugin_manager install_bundle
-#   with the absolute path of the cloned directory
-# other profiles:
-dsh plugin --profile web add /path/to/sleep-not-permitted
-```
-
-Prebuilt tarball (no clone, no build):
-
-```bash
-dsh plugin --profile web add https://github.com/JJJACKsong/sleep-not-permitted/releases/download/v0.1.0/dsh-plugin-sleep-not-permitted-0.1.0.tgz
+# desktop: plugin_manager install_bundle with the absolute path of the cloned directory
+dsh plugin --profile <profile> add /path/to/sleep-not-permitted
 ```
 
 Uninstall:
 
 ```bash
-dsh plugin --profile web remove dsh-plugin-sleep-not-permitted
+dsh plugin --profile <profile> remove dsh-plugin-sleep-not-permitted
 # desktop: plugin_manager remove_bundle dsh-plugin-sleep-not-permitted
 ```
 

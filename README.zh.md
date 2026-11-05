@@ -134,28 +134,33 @@ Lead 用 `wait_agent` 等队友。超过预算的等待——比如五分钟的 
 
 ## 安装 / 卸载
 
+**从 npm（推荐）**：
 
-本包是标准 DSH bundle（`dsh.bundle.patch` → `cordis.patch.yml`）：
+```bash
+dsh plugin --profile <profile> add dsh-plugin-sleep-not-permitted
+```
+
+桌面版的 profile 由应用托管：用插件管理器 / 插件页按 npm 包名 `dsh-plugin-sleep-not-permitted`
+安装，或在 Discover / 市场面板里装。
+
+**预构建 tarball**（不依赖 npm、不 clone）：
+
+```bash
+dsh plugin --profile <profile> add https://github.com/JJJACKsong/sleep-not-permitted/releases/download/v0.4.1/dsh-plugin-sleep-not-permitted-0.4.1.tgz
+```
+
+**从本地目录**（离线或改代码时）：
 
 ```bash
 git clone https://github.com/JJJACKsong/sleep-not-permitted.git
-
-# desktop profile（Electron 应用独占）：用会话内 plugin_manager 的 install_bundle，
-#   target 传克隆目录的绝对路径
-# 其他 profile：
-dsh plugin --profile web add /path/to/sleep-not-permitted
-```
-
-预构建 tarball（不 clone、不构建）：
-
-```bash
-dsh plugin --profile web add https://github.com/JJJACKsong/sleep-not-permitted/releases/download/v0.1.0/dsh-plugin-sleep-not-permitted-0.1.0.tgz
+# desktop：用 plugin_manager install_bundle，target 传克隆目录绝对路径
+dsh plugin --profile <profile> add /path/to/sleep-not-permitted
 ```
 
 卸载：
 
 ```bash
-dsh plugin --profile web remove dsh-plugin-sleep-not-permitted
+dsh plugin --profile <profile> remove dsh-plugin-sleep-not-permitted
 # desktop：plugin_manager remove_bundle dsh-plugin-sleep-not-permitted
 ```
 
