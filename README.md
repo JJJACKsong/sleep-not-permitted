@@ -200,7 +200,7 @@ node --test test/detect.test.mjs test/plugin.test.mjs
 
 ## Compatibility
 
-Tested against DSH `0.1.5-rc.2` and `0.2.1-rc.3`. It relies on two host seams —
+Tested against DSH `0.1.5-rc.2`, `0.2.1-rc.3` and `0.3.0-rc.4`. It relies on two host seams —
 `ctx.tools.guard()` and `ctx.systemPrompt.section()` — and fails loud at mount if they change.
 
 ## Boundaries
