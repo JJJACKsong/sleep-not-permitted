@@ -185,7 +185,7 @@ node --test test/detect.test.mjs test/plugin.test.mjs
 
 ## 兼容性
 
-在 DSH `0.1.5-rc.2` 与 `0.2.1-rc.3` 上验证。依赖两个宿主接缝——`ctx.tools.guard()` 与
+在 DSH `0.1.5-rc.2`、`0.2.1-rc.3` 与 `0.3.0-rc.4` 上验证。依赖两个宿主接缝——`ctx.tools.guard()` 与
 `ctx.systemPrompt.section()`；官方若在未来版本改动它们，插件会在挂载期 fail-loud。
 
 ## 已知边界
